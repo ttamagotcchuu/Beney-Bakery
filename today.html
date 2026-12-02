@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beney Bakery — Today's Bake</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Work+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="topbar">
+      <div class="topbar-inner container">
+        <div class="topbar-group">
+          <span class="dot dot-green"></span>
+          <span class="label-caps text-on-surface">Oven Status:</span>
+          <span>Morning Hearth Pulls Active</span>
+          <span class="dot-separator">•</span>
+          <span>Tues–Sun: 7:00 AM – 3:30 PM</span>
+        </div>
+        <div class="topbar-group">
+          <span class="hide-md">412 Elmwood Ave, Portland, OR</span>
+          <span class="dot-separator hide-md">•</span>
+          <span class="text-secondary">Batch No. 418 in Hearth</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-bar container">
+      <div class="brand">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9yIt6FwC7jirO6R2ke2mbf91f0sH9kLk3ClcYJuJdTklPWqIOHVjn9ltzzozFDA5LEp7EANEe4_SyIMH3Czryjm3tn_h2jGugb4cS_Mf-b-ZSH17f4KWb00H7TErHoMjeSEctsVowSVW7pi1_9-SgP9KWhXgXWT1ggkXmBC1bKZ442hGWEpCaYa1mpAOpF9XEEImZJaxvZlGuEh_uaJFHwmOzRgCUXncjFj5YELKyHY7O5BWpz7rN" alt="Beney Bakery Logo" class="brand-logo">
+        <a href="today.html" class="brand-link">
+          <span class="brand-name">Beney Bakery</span>
+          <span class="brand-tagline">Heritage Hearth &amp; Flour</span>
+        </a>
+      </div>
+
+      <nav class="main-nav">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/menu.html" class="nav-link">Menu &amp; Loaves</a>
+        <a href="/community.html" class="nav-link">Commmnity</a>
+        <a href="/preorder.html" class="nav-link">Weekly Pre-Orders</a>
+        <a href="today.html" class="nav-link">Today</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="preorder.html" class="btn btn-dark">
+          <span class="material-symbols-outlined icon-sm">shopping_bag</span>
+          <span>Pre-Order for Pickup</span>
+        </a>
+        <div class="avatar avatar-primary">
+          <span class="material-symbols-outlined icon-sm">person</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MAIN ============ -->
+  <main>
+    <div class="today-page-wrap">
+
+      <!-- === HERO === -->
+      <section class="today-hero">
+        <div>
+          <div class="meta-label-row">
+            <span class="text-secondary">Batch No. 418</span>
+            <span class="text-outline-variant">•</span>
+            <span class="text-on-surface-var" id="today-date">Selasa, 2 Desember 2026</span>
+            <span class="text-outline-variant">•</span>
+            <span class="text-tertiary">Tungku Aktif Sejak 04:15</span>
+          </div>
+          <h1>Selamat datang di pagi<br><span class="accent">Batch No. 418.</span></h1>
+          <p class="hero-lead">
+            Tiga puluh enam jam lalu, adonan ini masuk ke retarder. Sekarang ia sedang dalam
+            perjalanan terakhirnya: dari tungku batu ke atas meja kayu, siap dipotong,
+            diolesi mentega dingin, dan dinikmati sebelum jam sembilan.
+          </p>
+          <div class="today-hero-actions">
+            <a href="menu.html" class="btn btn-primary">
+              <span class="material-symbols-outlined icon-sm">menu_book</span>
+              <span>Lihat Menu Batch Hari Ini</span>
+            </a>
+            <a href="preorder.html" class="btn btn-dark">
+              <span class="material-symbols-outlined icon-sm">calendar_month</span>
+              <span>Kunci untuk Akhir Pekan</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="live-status-stack">
+          <div class="live-badge is-primary">
+            <div class="lb-icon">
+              <span class="material-symbols-outlined">local_fire_department</span>
+            </div>
+            <div class="lb-text">
+              <span class="lb-label">Tungku Utama</span>
+              <span class="lb-value">Aktif — 245°C</span>
+            </div>
+          </div>
+          <div class="live-badge">
+            <div class="lb-icon">
+              <span class="material-symbols-outlined">timer</span>
+            </div>
+            <div class="lb-text">
+              <span class="lb-label">Tarik Berikutnya</span>
+              <span class="lb-value" id="next-pull">Sourdough Batard — 08:30</span>
+            </div>
+          </div>
+          <div class="live-badge">
+            <div class="lb-icon">
+              <span class="material-symbols-outlined">spa</span>
+            </div>
+            <div class="lb-text">
+              <span class="lb-label">Flora Starter</span>
+              <span class="lb-value is-small">Aktif • Naik 2.4× dalam 6 jam</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- === METRICS DASHBOARD === -->
+      <section class="metrics-dashboard">
+        <div class="metric-tile is-primary">
+          <div class="metric-head">
+            <span class="metric-eyebrow">Suhu Ruang Fermentasi</span>
+            <span class="material-symbols-outlined">thermostat</span>
+          </div>
+          <span class="metric-value">22.4<span class="unit">°C</span></span>
+          <span class="metric-label">Stabil dalam 6 jam terakhir</span>
+          <span class="metric-trend">
+            <span class="material-symbols-outlined">check_circle</span>
+            Dalam rentang ideal
+          </span>
+        </div>
+
+        <div class="metric-tile is-secondary">
+          <div class="metric-head">
+            <span class="metric-eyebrow">Total Loaf Batch 418</span>
+            <span class="material-symbols-outlined">bakery_dining</span>
+          </div>
+          <span class="metric-value">184</span>
+          <span class="metric-label">Loaf + 96 pastry keluar hari ini</span>
+          <span class="metric-trend">
+            <span class="material-symbols-outlined">trending_up</span>
+            +12 dari batch sebelumnya
+          </span>
+        </div>
+
+        <div class="metric-tile is-tertiary">
+          <div class="metric-head">
+            <span class="metric-eyebrow">Walk-in Tersedia</span>
+            <span class="material-symbols-outlined">groups</span>
+          </div>
+          <span class="metric-value">40<span class="unit">%</span></span>
+          <span class="metric-label">Dari total produksi harian</span>
+          <span class="metric-trend">
+            <span class="material-symbols-outlined">check_circle</span>
+            Sampai rak terakhir
+          </span>
+        </div>
+
+        <div class="metric-tile is-primary">
+          <div class="metric-head">
+            <span class="metric-eyebrow">Antrean Counter</span>
+            <span class="material-symbols-outlined">schedule</span>
+          </div>
+          <span class="metric-value">±4<span class="unit">mnt</span></span>
+          <span class="metric-label">Estimasi waktu tunggu saat ini</span>
+          <span class="metric-trend">
+            <span class="material-symbols-outlined">south</span>
+            Lebih sepi dari biasanya
+          </span>
+        </div>
+      </section>
+
+      <!-- === FEATURED LOAF OF THE DAY === -->
+      <section class="featured-loaf">
+        <div class="featured-image">
+          <img alt="Elmwood Country Sourdough batch hari ini" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl5eamrYopxVlvbUGbLlWrl-gtP4LhWRFZqHlTBi7Ox__DKYpuUvRk_eNwz5tXcoOwP77kZt7GKWEiuXqL-IqzhLwQIMEv91qzhPrpFcdzpvlZ5UnnvYsajiQUDQ5P2QHgczT6vnkr9biqNYY0ltv6VDM4zqL8s7y2rEbWdZ-Kff4nTdO8Ca9JsEUBODWUG9iwpO20IwSXJ4icrq3tf6jlw_21k56u5NYeZvDIn6mL1I1mvOTjuF6M">
+          <span class="featured-image-badge">
+            <span class="dot-pulse"></span>
+            Hari Ini
+          </span>
+        </div>
+        <div class="featured-body">
+          <span class="eyebrow">Loaf Unggulan Batch 418</span>
+          <h2>Elmwood Country Sourdough</h2>
+          <p class="featured-desc">
+            Loaf yang menjadi alasan banyak tetangga Hawthorne berjalan kaki setiap Sabtu pagi.
+            Fermentasi 36 jam dengan Flora, gandum Hard Red dari Camas Country Mill, dan remah
+            custardy yang berongga. Kerak berkaramel, tipis, dan tidak pahit.
+          </p>
+
+          <div class="featured-meta">
+            <div class="featured-meta-item">
+              <span class="fm-label">Berat</span>
+              <span class="fm-value">900g Batard</span>
+            </div>
+            <div class="featured-meta-item">
+              <span class="fm-label">Fermentasi</span>
+              <span class="fm-value">36 Jam</span>
+            </div>
+            <div class="featured-meta-item">
+              <span class="fm-label">Hydration</span>
+              <span class="fm-value">80%</span>
+            </div>
+          </div>
+
+          <div class="featured-actions">
+            <span class="featured-price">$9.50</span>
+            <a href="preorder.html" class="btn btn-primary">
+              <span class="material-symbols-outlined icon-sm">add_shopping_cart</span>
+              <span>Kunci Sekarang</span>
+            </a>
+            <a href="menu.html" class="btn btn-dark">
+              <span class="material-symbols-outlined icon-sm">menu_book</span>
+              <span>Semua Loaf Hari Ini</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- === PULL TIMELINE === -->
+      <section class="pull-timeline-section">
+        <div class="pull-timeline-head">
+          <div>
+            <span class="eyebrow">Jadwal Tungku Hari Ini</span>
+            <h2>Hearth Pull Timeline — 2 Des 2026</h2>
+          </div>
+          <span class="now-label">
+            <span class="material-symbols-outlined">schedule</span>
+            Sekarang: 07:12 — Viennoiserie siap
+          </span>
+        </div>
+
+        <div class="pull-timeline">
+          <div class="pull-event is-done">
+            <span class="pull-event-time">04:15</span>
+            <span class="pull-event-title">Pemanasan Tungku Batu</span>
+            <span class="pull-event-desc">Tungku dipanaskan dari 20°C hingga 260°C selama 3 jam.</span>
+            <span class="pull-event-tag done">
+              <span class="material-symbols-outlined" style="font-size:12px;">check</span>
+              Selesai
+            </span>
+          </div>
+
+          <div class="pull-event is-done">
+            <span class="pull-event-time">07:00</span>
+            <span class="pull-event-title">Viennoiserie &amp; Croissant</span>
+            <span class="pull-event-desc">96 pastry laminated — croissant, pain au chocolat, cardamom knot.</span>
+            <span class="pull-event-tag done">
+              <span class="material-symbols-outlined" style="font-size:12px;">check</span>
+              Sudah di rak
+            </span>
+          </div>
+
+          <div class="pull-event is-active">
+            <span class="pull-event-time">08:30</span>
+            <span class="pull-event-title">Sourdough Boules &amp; Batards</span>
+            <span class="pull-event-desc">64 loaf — Elmwood Country, Spelt Boule, Seeded Rye. Batch inti hari ini.</span>
+            <span class="pull-event-tag active">
+              <span class="material-symbols-outlined" style="font-size:12px;">local_fire_department</span>
+              Sedang di tungku
+            </span>
+          </div>
+
+          <div class="pull-event is-upcoming">
+            <span class="pull-event-time">10:30</span>
+            <span class="pull-event-title">Focaccia &amp; Savory Tarts</span>
+            <span class="pull-event-desc">Rosemary focaccia slab + leek &amp; Gruyère tart + seasonal quiche.</span>
+            <span class="pull-event-tag upcoming">
+              <span class="material-symbols-outlined" style="font-size:12px;">schedule</span>
+              Berikutnya
+            </span>
+          </div>
+
+          <div class="pull-event is-upcoming">
+            <span class="pull-event-time">12:15</span>
+            <span class="pull-event-title">Afternoon Ciabatta &amp; Slices</span>
+            <span class="pull-event-desc">Roasted garlic ciabatta dan irisan loaf sore untuk pembeli terakhir.</span>
+            <span class="pull-event-tag upcoming">
+              <span class="material-symbols-outlined" style="font-size:12px;">schedule</span>
+              Berikutnya
+            </span>
+          </div>
+
+          <div class="pull-event is-upcoming">
+            <span class="pull-event-time">15:30</span>
+            <span class="pull-event-title">Counter Tutup</span>
+            <span class="pull-event-desc">Loaf sisa disumbangkan ke Hawthorne Community Kitchen.</span>
+            <span class="pull-event-tag upcoming">
+              <span class="material-symbols-outlined" style="font-size:12px;">schedule</span>
+              Akhir hari
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- === SPLIT BANNERS === -->
+      <div class="split-banners">
+        <div class="counter-banner">
+          <span class="cb-label">
+            <span class="material-symbols-outlined" style="font-size:14px;">storefront</span>
+            Sedang di Counter
+          </span>
+          <h3>Viennoiserie masih hangat.&nbsp;Batard tinggal 15 menit lagi.</h3>
+          <p>
+            Kalau kamu berjalan kaki sekarang dari Elmwood &amp; 14th, kamu akan tiba tepat saat
+            loaf pertama keluar dari tungku. Bau karamelnya akan menyambutmu dari ujung gang.
+          </p>
+          <a href="community.html" class="cb-link">
+            <span>Lihat lokasi &amp; arah</span>
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="bakers-note">
+          <div class="bn-icon">
+            <span class="material-symbols-outlined">format_quote</span>
+          </div>
+          <blockquote>
+            "Batch hari ini terasa lebih hidup dari biasanya — Flora bangun lebih cepat karena
+            suhu dapur turun semalam. Kamu akan merasakan asamnya sedikit lebih tajam, dan itu bagus."
+          </blockquote>
+          <cite>— Sarah Beney, Head Baker — 06:40 hari ini</cite>
+        </div>
+      </div>
+
+      <!-- === QUICK NAV === -->
+      <section>
+        <div class="pull-timeline-head">
+          <div>
+            <span class="eyebrow">Jelajahi Lebih Lanjut</span>
+            <h2>Ke Mana Setelah Ini?</h2>
+          </div>
+        </div>
+
+        <div class="quick-nav-grid">
+          <a href="menu.html" class="quick-nav-tile">
+            <div class="qnt-icon">
+              <span class="material-symbols-outlined">menu_book</span>
+            </div>
+            <h4>Menu &amp; Loaves</h4>
+            <p>Katalog lengkap 15 produk: hearth breads, viennoiserie, savory bakes, dan pantry provisions.</p>
+            <span class="qnt-link">
+              Buka katalog
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </span>
+          </a>
+
+          <a href="index.html" class="quick-nav-tile">
+            <div class="qnt-icon">
+              <span class="material-symbols-outlined">auto_stories</span>
+            </div>
+            <h4>Our Story &amp; Flour</h4>
+            <p>Dari guci Flora di dapur 30 meter persegi hingga tiga petani gandum Willamette Valley.</p>
+            <span class="qnt-link">
+              Baca cerita
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </span>
+          </a>
+
+          <a href="preorder.html" class="quick-nav-tile">
+            <div class="qnt-icon">
+              <span class="material-symbols-outlined">event_available</span>
+            </div>
+            <h4>Weekly Pre-Orders</h4>
+            <p>Kunci loaf favoritmu sebelum Kamis 21:00. Pickup Sabtu atau Minggu, bayar di counter.</p>
+            <span class="qnt-link">
+              Mulai pre-order
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </span>
+          </a>
+
+          <a href="community.html" class="quick-nav-tile">
+            <div class="qnt-icon">
+              <span class="material-symbols-outlined">forum</span>
+            </div>
+            <h4>Jam Buka &amp; Ulasan</h4>
+            <p>Jadwal operasional lengkap, lokasi Hawthorne, dan 420+ ulasan jujur dari tetangga.</p>
+            <span class="qnt-link">
+              Baca ulasan
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="footer-brand-name">Beney Bakery</span>
+          <p class="footer-text">
+            Independent hearth bakery committed to slow 36-hour sourdough fermentation,
+            100% regional stone-ground grains, and honest neighborhood hospitality.
+          </p>
+          <div class="footer-flour-box">
+            <span class="flour-label">Stone-Ground Heritage Flour</span>
+            <p>Sourced unbleached from Willamette Valley and Camas Country Mill. Zero synthetic conditioners or commercial dough improvers.</p>
+          </div>
+          <div class="footer-socials">
+            <a href="#">Instagram</a>
+            <span class="dot-separator">•</span>
+            <a href="#">Flour Guild</a>
+            <span class="dot-separator">•</span>
+            <a href="#">Quarterly Gazette</a>
+          </div>
+        </div>
+
+        <div>
+          <span class="footer-heading">Oven &amp; Counter Hours</span>
+          <ul class="footer-list">
+            <li><strong>Tuesday – Friday</strong><span>7:00 AM – 3:30 PM</span></li>
+            <li><strong>Saturday</strong><span>7:30 AM – 3:00 PM</span></li>
+            <li><strong>Sunday</strong><span>8:00 AM – 2:00 PM</span></li>
+            <li class="muted"><strong>Monday</strong><span>Closed for Milling &amp; Culture Care</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="footer-heading">The Counter</span>
+          <a href="today.html" class="footer-list-link">Today's Oven Pulls</a>
+          <a href="menu.html" class="footer-list-link">Bread Catalog &amp; Crumb</a>
+          <a href="preorder.html" class="footer-list-link">Saturday Box Reservations</a>
+          <a href="index.html" class="footer-list-link">Grain Producers</a>
+          <a href="community.html" class="footer-list-link">Pickup Windows</a>
+        </div>
+
+        <div class="footer-newsletter">
+          <span class="footer-heading">Saturday Gazette</span>
+          <p>Receive weekly loaf rosters, seasonal laminated pastry drops, and holiday hearth reservations every Thursday dawn.</p>
+          <form>
+            <label for="footer-email" style="position:absolute;left:-9999px;">Email Address</label>
+            <input id="footer-email" type="email" placeholder="your.name@domain.com">
+            <button type="button">Subscribe to Hearth Notes</button>
+          </form>
+          <span class="hint">Zero spam. Only fresh baking schedules and grain updates.</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="address">
+          <span class="material-symbols-outlined">pin_drop</span>
+          <span>412 Elmwood Avenue, Hawthorne District, Portland, OR 97214</span>
+        </div>
+        <div class="footer-links">
+          <a href="#">Allergen &amp; Seed Oil Statement</a>
+          <a href="#">Accessibility</a>
+          <span>© 2025 Beney Bakery Co. Hand-crafted daily.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ JS: LIVE CLOCK ============ -->
+  <script>
+    (function initTodayBake() {
+      const dateEl = document.getElementById('today-date');
+      const nextPullEl = document.getElementById('next-pull');
+
+      // Format tanggal hari ini
+      const now = new Date();
+      const days = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
+      const months = [
+        'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
+        'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
+      ];
+      const dateString = days[now.getDay()] + ', ' + now.getDate() + ' ' +
+                        months[now.getMonth()] + ' ' + now.getFullYear();
+      if (dateEl) dateEl.textContent = dateString;
+
+      // Logika: pull berikutnya berdasarkan jam sekarang
+      const hour = now.getHours() + (now.getMinutes() / 60);
+      let nextPull = 'Sourdough Batard — 08:30';
+      if (hour >= 8.5 && hour < 10.5) {
+        nextPull = 'Focaccia & Tarts — 10:30';
+      } else if (hour >= 10.5 && hour < 12.25) {
+        nextPull = 'Afternoon Ciabatta — 12:15';
+      } else if (hour >= 12.25) {
+        nextPull = 'Counter tutup — 15:30';
+      }
+      if (nextPullEl) nextPullEl.textContent = nextPull;
+    })();
+  </script>
+
+</body>
+</html>
